@@ -1127,7 +1127,19 @@
       "static-pages",
       "features",
       "festival",
-      "languages"
+      "languages",
+      "x-admin-url",
+      "x-admin-theme",
+      "x-a11y",
+      "x-section-adv",
+      "x-festival-dates",
+      "x-add-component",
+      "x-photos",
+      "x-brandkit",
+      "x-github",
+      "x-zip",
+      "x-domain",
+      "people"
     ],
     "pkg": "default"
   },
