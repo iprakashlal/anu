@@ -1139,7 +1139,8 @@
       "x-github",
       "x-zip",
       "x-domain",
-      "people"
+      "people",
+      "activity"
     ],
     "pkg": "default"
   },
