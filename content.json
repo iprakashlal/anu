@@ -469,6 +469,18 @@
     "api": {
       "on": false,
       "url": ""
+    },
+    "picachat": {
+      "on": true,
+      "name": "Picachat",
+      "label": "",
+      "greeting": "Hi! Ask me anything about this website.",
+      "side": "right",
+      "color": "",
+      "flows": true,
+      "live": true,
+      "away": "We usually reply within a day.",
+      "alert": true
     }
   },
   "emails": {
@@ -1139,8 +1151,12 @@
       "x-github",
       "x-zip",
       "x-domain",
+      "x-picachat-flows",
+      "x-picachat-live",
+      "x-picachat-brand",
       "people",
-      "activity"
+      "activity",
+      "picachat"
     ],
     "pkg": "default"
   },
@@ -1154,7 +1170,8 @@
       "consent",
       "formprivacy",
       "footer",
-      "adminfeat"
+      "adminfeat",
+      "picachat"
     ],
     "v": {
       "emails": {
@@ -1231,6 +1248,22 @@
             "pz-fresh-arrivals",
             "pz-creator-cut"
           ]
+        }
+      },
+      "picachat": {
+        "addons": {
+          "picachat": {
+            "on": true,
+            "name": "Picachat",
+            "label": "",
+            "greeting": "Hi! Ask me anything about this website.",
+            "side": "right",
+            "color": "",
+            "flows": true,
+            "live": true,
+            "away": "We usually reply within a day.",
+            "alert": true
+          }
         }
       }
     }
