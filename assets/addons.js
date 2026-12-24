@@ -120,7 +120,14 @@
   function mount(C, o) {
     o = o || {}; var A = (C && C.addons) || {}; css();
     chat(A.chat); badge(A.badge, o); stack(); setTimeout(stack, 900); code(A.code, o, C); forms(A.api, o);
-    picachat(C, o);
+    picachat(C, o); book(C, o);
+  }
+  /* Booking & Reservation (assets/book.js): the booking page's box and the "Book now" sheet; loaded only when bookings are on. */
+  var sbP = null;
+  function book(C, o) {
+    if (!(C && C.booking && C.booking.on) && !window.SiteBook) return;
+    (sbP || (sbP = new Promise(function (ok, no) { if (window.SiteBook) return ok(); var s = document.createElement("script"); s.src = "assets/book.js"; s.onload = ok; s.onerror = no; document.head.appendChild(s); })))
+      .then(function () { window.SiteBook.mount(C, { preview: o.preview, site: o.site, kind: o.kind }); }).catch(function () {});
   }
   /* Picachat (assets/picachat.js): the site's own chat, answering from its public content; loaded only when it's on. */
   var pcP = null;
