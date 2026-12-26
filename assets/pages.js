@@ -118,7 +118,7 @@
     return '<article class="sp" id="page" data-align="' + (p.align === "center" ? "center" : "left") + '" data-size="' + esc(p.size || "large") + '" data-width="' + esc(p.width || "narrow") + '"><div class="sp-in">' +
       (opts.preview && p.show === false ? '<span class="sp-flag">Hidden: visitors can\'t open this page</span>' : "") +
       (opts.home && p.crumbs !== false ? '<p class="sp-crumbs"><a href="' + esc(opts.home) + '">' + esc(opts.homeLabel || "Home") + "</a> / " + esc(p.navLabel || p.title) + "</p>" : "") +
-      head + toc + (p.kind === "booking" ? (b.html ? '<div class="sp-body">' + b.html + "</div>" : "") + '<div data-site-book></div>' : '<div class="sp-body">' + (b.html || (opts.preview ? '<p style="opacity:.6">Write this page\'s text in the editor.</p>' : "")) + "</div>" + (p.book ? '<div data-site-book style="margin-top:28px"></div>' : "")) + "</div></article>";
+      head + toc + '<div class="sp-body">' + (b.html || (opts.preview ? '<p style="opacity:.6">Write this page\'s text in the editor.</p>' : "")) + "</div></div></article>";
   }
   function missing(opts) {
     opts = opts || {}; css();
